@@ -26,4 +26,17 @@
    - **둘 다 동시에 볼 때:** `-verbose:class -XX:+PrintCompilation`
 3. **확인:** 하단 `Run` 탭 콘솔에 `[class,load]`로 시작하는 클래스 로딩 로그나, 숫자·컴파일 레벨(`3`: C1, `4`: C2 등)이 포함된 JIT 컴파일 로그가 출력됨
 
+## 실제로 확인하는 방법 (터미널 / CLI)
+
+`javac`로 컴파일한 뒤, `java` 명령어 뒤에 **클래스명보다 앞쪽**에 VM 옵션을 붙여 실행합니다. (예시 클래스명: `Main`)
+
+1. **컴파일**
+
+   ```bash
+   javac Main.java
+   ```
+
+   동적 클래스 로딩만 볼 때: java -verbose:class Main | grep "Main"
+   JIT 컴파일 로그만 볼 때: java -XX:+PrintCompilation Main > jit.log
+
 ![이미지로 정리](image.png)
