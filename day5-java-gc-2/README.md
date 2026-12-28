@@ -68,7 +68,7 @@
 - **Humongous 방지:** 대용량 파일·엑셀을 한 번에 메모리에 올리면 Region 크기의 50% 이상인 `Humongous` 객체가 쌓여 파편화 및 조기 Full GC를 유발함
 - **설계 개선:** 개발 단계부터 **스트리밍 처리, 페이징 조회, 캐시 만료 정책(TTL/LRU)**을 자연스럽게 적용
 
-![01. Stop-The-World](./images/gc-01-stw.png)
-![02. 주요 GC 4가지 비교](./images/gc-02-compare.png)
-![03. G1 GC 구조 및 동작](./images/gc-03-g1.png)
-![04. OOM 대처 프로세스](./images/gc-04-oom.png)
+![01. Stop-The-World](gc-01-stw.png)
+![02. 주요 GC 4가지 비교](gc-02-compare.png)
+![03. G1 GC 구조 및 동작](gc-03-g1.png)
+![04. OOM 대처 프로세스](gc-04-oom.png)
